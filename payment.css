@@ -1,0 +1,6 @@
+.product-modal { max-height: calc(100dvh - 24px); overflow-y: auto; }
+.checkout-screen { background: var(--cream); padding: 48px; max-width: 620px; margin: auto; text-align: left; }
+.checkout-screen h2 { font-family: 'Playfair Display', serif; font-size: 2.65rem; line-height: 1.05; margin: 0 0 25px; color: var(--ink); text-align: center; }.checkout-screen .eyebrow { text-align: center; }
+.checkout-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }.checkout-fields label { display: grid; gap: 7px; font-size: .77rem; font-weight: 700; }.checkout-fields input, .checkout-fields textarea { width: 100%; padding: 12px; border: 1px solid var(--line); background: #fffdf8; color: var(--ink); font: inherit; font-size: .86rem; }.checkout-fields textarea { min-height: 82px; resize: vertical; }.checkout-fields .full-width { grid-column: 1 / -1; }.checkout-fields small { font-weight: 400; color: var(--clay); }
+.checkout-screen .add-button { width: 100%; border: 0; cursor: pointer; justify-content: center; margin-top: 22px; }.whatsapp-note { margin: 14px 0 0; text-align: center; font-size: .78rem; line-height: 1.5; color: var(--clay); }
+@media (max-width: 520px) { .checkout-screen { padding: 42px 22px; }.checkout-screen h2 { font-size: 2.3rem; }.checkout-fields { grid-template-columns: 1fr; }.checkout-fields .full-width { grid-column: auto; } }
