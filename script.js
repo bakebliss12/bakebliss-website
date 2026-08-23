@@ -4,10 +4,8 @@ const products = [
   { name: 'Chocolate Truffle Cake', type: 'Cake', price: 850, image: 'assets/logo.png', description: 'Rich, tender chocolate sponge layered with silky dark chocolate truffle cream.', ingredients: 'Flour, dark chocolate, cocoa, eggs, cream, sugar, butter.' },
   { name: 'Muffin', type: 'Dry cake', price: 50, image: 'assets/i.jpeg', description: 'A soft, freshly baked muffin for a sweet little treat.', ingredients: 'Flour, butter, eggs, vanilla, milk, sugar.' },
   { name: 'Cinnamon Morning Roll', type: 'Sweet roll', price: 250, image: 'assets/logo.png', description: 'Fluffy cinnamon-swirled dough with a light vanilla glaze.', ingredients: 'Flour, butter, milk, cinnamon, brown sugar, yeast, vanilla.' },
-  { name: 'Vanilla Cupcake', type: 'Cupcake', price: 120, image: 'assets/muffines.png', description: 'A soft vanilla cupcake with creamy frosting.',  ingredients: 'Flour, eggs, butter, sugar, vanilla, cream.'
-},
-{ name: '', type: 'Cupcake', price: 120, image: 'assets/muffines.png', description: 'A soft vanilla cupcake with creamy frosting.',  ingredients: 'Flour, eggs, butter, sugar, vanilla, cream.'
-},
+  { name: 'Vanilla Cupcake', type: 'Cupcake', price: 120, image: 'assets/muffines.png', description: 'A soft vanilla cupcake with creamy frosting.',  ingredients: 'Flour, eggs, butter, sugar, vanilla, cream.'},
+{ name: '', type: 'Cupcake', price: 120, image: 'assets/muffines.png', description: 'A soft vanilla cupcake with creamy frosting.',  ingredients: 'Flour, eggs, butter, sugar, vanilla, cream.'},
 
 ];  
 const grid = document.querySelector('#product-grid');
