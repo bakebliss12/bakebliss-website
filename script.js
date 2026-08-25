@@ -1,12 +1,10 @@
 const WHATSAPP_NUMBER = '9779847369790';
 const products = [
-  { name: 'Browine cake (1 pound)', type: 'Cake', price: 850, image: 'assets/logo.png', description: 'A rich, delicious cake prepared fresh for your celebration.', ingredients: 'Flour, chocolate, cocoa, eggs, cream, sugar, butter.' },
-  { name: 'Chocolate Truffle Cake', type: 'Cake', price: 850, image: 'assets/logo.png', description: 'Rich, tender chocolate sponge layered with silky dark chocolate truffle cream.', ingredients: 'Flour, dark chocolate, cocoa, eggs, cream, sugar, butter.' },
-  { name: 'Muffin', type: 'Dry cake', price: 50, image: 'assets/i.jpeg', description: 'A soft, freshly baked muffin for a sweet little treat.', ingredients: 'Flour, butter, eggs, vanilla, milk, sugar.' },
-  { name: 'Cinnamon Morning Roll', type: 'Sweet roll', price: 250, image: 'assets/logo.png', description: 'Fluffy cinnamon-swirled dough with a light vanilla glaze.', ingredients: 'Flour, butter, milk, cinnamon, brown sugar, yeast, vanilla.' },
-  { name: 'Vanilla Cupcake', type: 'Cupcake', price: 120, image: 'assets/muffines.png', description: 'A soft vanilla cupcake with creamy frosting.',  ingredients: 'Flour, eggs, butter, sugar, vanilla, cream.'},
-{ name: '', type: 'Cupcake', price: 120, image: 'assets/muffines.png', description: 'A soft vanilla cupcake with creamy frosting.',  ingredients: 'Flour, eggs, butter, sugar, vanilla, cream.'},
-
+  { name: 'Browine cake (1 pound)', type: 'Cake', price: 850, image: 'assets/browinecake.png', description: 'A rich, delicious cake prepared fresh for your celebration.', ingredients: 'Flour, chocolate, cocoa, eggs, cream, sugar, butter.' },
+  { name: 'Chocolate Truffle Cake', type: 'Cake', price: 850, image: 'assets/chocolate-truffle-cake.png', description: 'Rich, tender chocolate sponge layered with silky dark chocolate truffle cream.', ingredients: 'Flour, dark chocolate, cocoa, eggs, cream, sugar, butter.' },
+  { name: 'Vanilla Cupcake', type: 'cup cake', price: 50, image: 'assets/muffines.png', description: 'A soft, freshly baked muffin for a sweet little treat toped  with vanilla wiped .', ingredients: 'Flour, butter, eggs, vanilla, milk, sugar. wiping cream' },
+  { name: 'Cinnamon Morning Roll', type: 'Sweet roll', price: 250, image: 'assets/cinnamon-morning-roll.png', description: 'Fluffy cinnamon-swirled dough with a light vanilla glaze.', ingredients: 'Flour, butter, milk, cinnamon, brown sugar, yeast, vanilla.' },
+ { name: 'Fudge Brownie', type: 'Brownie', price: 150, image: 'assets/brouine.png', description: 'Fluffy cinnamon-swirled dough with a light vanilla glaze.', ingredients: 'Flour, butter, milk, cinnamon, brown sugar, yeast, vanilla.' },
 ];  
 const grid = document.querySelector('#product-grid');
 const modal = document.querySelector('#product-modal');
